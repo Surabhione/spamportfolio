@@ -264,7 +264,7 @@ a {
 .hero-copy::before {
   content: "";
   position: absolute;
-  inset: -50px;
+  inset: -100px -500px -100px -100px;
   background-image: 
     radial-gradient(circle at 5% 10%, #7d2839 0%, transparent 12%),
     radial-gradient(circle at 18% 8%, #a03850 0%, transparent 11%),
