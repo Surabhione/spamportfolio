@@ -69,3 +69,78 @@ document.querySelector("#contact-form").addEventListener("submit", (event) => {
 document.querySelector("#print-page").addEventListener("click", () => {
   window.print();
 });
+
+// Glittery cursor effect
+const colors = ["#7d2839", "#d97f3a", "#a03850", "#e8a052", "#6b7d2a"];
+const glitterCount = 8;
+
+document.addEventListener("mousemove", (e) => {
+  for (let i = 0; i < glitterCount; i++) {
+    createGlitter(e.clientX, e.clientY);
+  }
+});
+
+function createGlitter(x, y) {
+  const glitter = document.createElement("div");
+  const size = Math.random() * 8 + 3;
+  const offsetX = (Math.random() - 0.5) * 60;
+  const offsetY = (Math.random() - 0.5) * 60;
+  const color = colors[Math.floor(Math.random() * colors.length)];
+  const duration = Math.random() * 800 + 400;
+
+  glitter.style.cssText = `
+    position: fixed;
+    left: ${x + offsetX}px;
+    top: ${y + offsetY}px;
+    width: ${size}px;
+    height: ${size}px;
+    background: ${color};
+    border-radius: 50%;
+    pointer-events: none;
+    box-shadow: 0 0 ${size * 2}px ${color};
+    animation: glitterFloat ${duration}ms ease-out forwards;
+    z-index: 9999;
+  `;
+
+  document.body.appendChild(glitter);
+
+  setTimeout(() => glitter.remove(), duration);
+}
+
+// Add glitter animation to stylesheet dynamically
+const style = document.createElement("style");
+style.textContent = `
+  @keyframes glitterFloat {
+    0% {
+      opacity: 1;
+      transform: translate(0, 0) scale(1);
+    }
+    100% {
+      opacity: 0;
+      transform: translate(${(Math.random() - 0.5) * 100}px, ${Math.random() * 100 + 50}px) scale(0);
+    }
+  }
+`;
+document.head.appendChild(style);
+
+// Interactive hover effects on buttons and links
+const interactiveElements = document.querySelectorAll("a, button, .button, .panel, .mini-card");
+
+interactiveElements.forEach((el) => {
+  el.addEventListener("mouseenter", (e) => {
+    for (let i = 0; i < 15; i++) {
+      createGlitter(e.clientX, e.clientY);
+    }
+  });
+});
+
+// Add subtle glow to hero portrait on hover
+const heroPortrait = document.querySelector(".hero-portrait img");
+if (heroPortrait) {
+  heroPortrait.addEventListener("mouseenter", () => {
+    heroPortrait.style.boxShadow = "0 0 30px rgba(217, 127, 58, 0.6)";
+  });
+  heroPortrait.addEventListener("mouseleave", () => {
+    heroPortrait.style.boxShadow = "none";
+  });
+}
