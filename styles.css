@@ -268,16 +268,16 @@ a {
   background-image: 
     radial-gradient(circle at 5% 10%, #7d2839 0%, transparent 12%),
     radial-gradient(circle at 22% 5%, #a03850 0%, transparent 10%),
-    radial-gradient(circle at 40% 15%, #7d2839 0%, transparent 12%),
+    radial-gradient(circle at 40% 15%, #d97f3a 0%, transparent 12%),
     radial-gradient(circle at 60% 8%, #a03850 0%, transparent 11%),
     radial-gradient(circle at 80% 18%, #7d2839 0%, transparent 12%),
-    radial-gradient(circle at 95% 12%, #a03850 0%, transparent 10%),
+    radial-gradient(circle at 95% 12%, #e8a052 0%, transparent 10%),
     radial-gradient(circle at 10% 48%, #7d2839 0%, transparent 13%),
-    radial-gradient(circle at 32% 55%, #a03850 0%, transparent 12%),
+    radial-gradient(circle at 32% 55%, #d97f3a 0%, transparent 12%),
     radial-gradient(circle at 55% 50%, #7d2839 0%, transparent 12%),
     radial-gradient(circle at 75% 58%, #a03850 0%, transparent 11%),
-    radial-gradient(circle at 92% 52%, #7d2839 0%, transparent 12%),
-    radial-gradient(circle at 15% 92%, #a03850 0%, transparent 11%),
+    radial-gradient(circle at 92% 52%, #e8a052 0%, transparent 12%),
+    radial-gradient(circle at 15% 92%, #d97f3a 0%, transparent 11%),
     radial-gradient(circle at 48% 95%, #7d2839 0%, transparent 12%),
     radial-gradient(circle at 82% 88%, #a03850 0%, transparent 11%);
   pointer-events: none;
