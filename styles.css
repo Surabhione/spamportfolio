@@ -258,6 +258,46 @@ a {
 .hero-copy {
   max-width: 980px;
   animation: rise-in 700ms var(--ease) both;
+  position: relative;
+}
+
+.hero-copy::before {
+  content: "";
+  position: absolute;
+  inset: -50px;
+  background-image: 
+    radial-gradient(circle at 5% 10%, #7d2839 0%, transparent 3%),
+    radial-gradient(circle at 15% 8%, #a03850 0%, transparent 2.5%),
+    radial-gradient(circle at 25% 15%, #7d2839 0%, transparent 3%),
+    radial-gradient(circle at 35% 5%, #a03850 0%, transparent 2.5%),
+    radial-gradient(circle at 45% 12%, #7d2839 0%, transparent 3%),
+    radial-gradient(circle at 55% 8%, #a03850 0%, transparent 2.5%),
+    radial-gradient(circle at 65% 15%, #7d2839 0%, transparent 3%),
+    radial-gradient(circle at 75% 6%, #a03850 0%, transparent 2.5%),
+    radial-gradient(circle at 85% 14%, #7d2839 0%, transparent 3%),
+    radial-gradient(circle at 92% 10%, #a03850 0%, transparent 2.5%),
+    radial-gradient(circle at 8% 35%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 20% 40%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 38% 38%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 48% 42%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 62% 36%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 75% 40%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 88% 38%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 95% 42%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 10% 65%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 28% 68%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 42% 64%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 55% 70%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 70% 66%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 82% 70%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 92% 65%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 15% 92%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 35% 88%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 52% 95%, #a03850 0%, transparent 3%),
+    radial-gradient(circle at 70% 90%, #7d2839 0%, transparent 2.5%),
+    radial-gradient(circle at 85% 92%, #a03850 0%, transparent 3%);
+  pointer-events: none;
+  z-index: 0;
 }
 
 .eyebrow {
@@ -267,6 +307,8 @@ a {
   font-weight: 800;
   letter-spacing: 0;
   text-transform: uppercase;
+  position: relative;
+  z-index: 1;
 }
 
 h1,
@@ -285,6 +327,8 @@ h1 {
   font-family: Georgia, 'Times New Roman', serif;
   letter-spacing: -0.06em;
   text-transform: none;
+  position: relative;
+  z-index: 1;
 }
 
 h1 span {
@@ -321,6 +365,8 @@ h3 {
   margin-bottom: 30px;
   color: #dfd3c0;
   font-size: clamp(1.05rem, 2vw, 1.28rem);
+  position: relative;
+  z-index: 1;
 }
 
 .hero-portrait {
