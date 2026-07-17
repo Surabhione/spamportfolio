@@ -267,34 +267,18 @@ a {
   inset: -100px -500px -100px -100px;
   background-image: 
     radial-gradient(circle at 5% 10%, #7d2839 0%, transparent 12%),
-    radial-gradient(circle at 18% 8%, #a03850 0%, transparent 11%),
     radial-gradient(circle at 32% 14%, #d97f3a 0%, transparent 12%),
-    radial-gradient(circle at 48% 6%, #a03850 0%, transparent 11%),
     radial-gradient(circle at 62% 12%, #7d2839 0%, transparent 12%),
-    radial-gradient(circle at 76% 8%, #e8a052 0%, transparent 11%),
     radial-gradient(circle at 88% 14%, #a03850 0%, transparent 12%),
-    radial-gradient(circle at 98% 10%, #7d2839 0%, transparent 11%),
-    radial-gradient(circle at 8% 30%, #d97f3a 0%, transparent 12%),
     radial-gradient(circle at 25% 35%, #7d2839 0%, transparent 11%),
-    radial-gradient(circle at 42% 28%, #a03850 0%, transparent 12%),
     radial-gradient(circle at 58% 33%, #e8a052 0%, transparent 11%),
-    radial-gradient(circle at 72% 30%, #7d2839 0%, transparent 12%),
     radial-gradient(circle at 85% 35%, #d97f3a 0%, transparent 11%),
-    radial-gradient(circle at 95% 28%, #a03850 0%, transparent 12%),
     radial-gradient(circle at 12% 55%, #7d2839 0%, transparent 13%),
-    radial-gradient(circle at 28% 50%, #e8a052 0%, transparent 12%),
     radial-gradient(circle at 42% 58%, #d97f3a 0%, transparent 12%),
-    radial-gradient(circle at 58% 52%, #7d2839 0%, transparent 12%),
     radial-gradient(circle at 72% 58%, #a03850 0%, transparent 12%),
-    radial-gradient(circle at 85% 50%, #e8a052 0%, transparent 12%),
-    radial-gradient(circle at 95% 55%, #7d2839 0%, transparent 12%),
-    radial-gradient(circle at 8% 78%, #d97f3a 0%, transparent 11%),
     radial-gradient(circle at 22% 82%, #a03850 0%, transparent 12%),
-    radial-gradient(circle at 38% 75%, #7d2839 0%, transparent 11%),
     radial-gradient(circle at 52% 85%, #e8a052 0%, transparent 12%),
-    radial-gradient(circle at 68% 78%, #d97f3a 0%, transparent 11%),
-    radial-gradient(circle at 82% 82%, #7d2839 0%, transparent 12%),
-    radial-gradient(circle at 92% 75%, #a03850 0%, transparent 11%);
+    radial-gradient(circle at 82% 82%, #7d2839 0%, transparent 12%);
   pointer-events: none;
   z-index: 0;
 }
