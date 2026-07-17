@@ -70,23 +70,26 @@ document.querySelector("#print-page").addEventListener("click", () => {
   window.print();
 });
 
-// Glittery cursor effect
+// Glittery cursor effect - optimized
 const colors = ["#7d2839", "#d97f3a", "#a03850", "#e8a052", "#6b7d2a"];
-const glitterCount = 8;
+let lastGlitterTime = 0;
+const glitterDelay = 30; // Only create glitter every 30ms
 
 document.addEventListener("mousemove", (e) => {
-  for (let i = 0; i < glitterCount; i++) {
+  const now = Date.now();
+  if (now - lastGlitterTime > glitterDelay) {
     createGlitter(e.clientX, e.clientY);
+    lastGlitterTime = now;
   }
 });
 
 function createGlitter(x, y) {
   const glitter = document.createElement("div");
-  const size = Math.random() * 8 + 3;
-  const offsetX = (Math.random() - 0.5) * 60;
-  const offsetY = (Math.random() - 0.5) * 60;
+  const size = Math.random() * 6 + 2;
+  const offsetX = (Math.random() - 0.5) * 40;
+  const offsetY = (Math.random() - 0.5) * 40;
   const color = colors[Math.floor(Math.random() * colors.length)];
-  const duration = Math.random() * 800 + 400;
+  const duration = Math.random() * 600 + 300;
 
   glitter.style.cssText = `
     position: fixed;
@@ -97,40 +100,45 @@ function createGlitter(x, y) {
     background: ${color};
     border-radius: 50%;
     pointer-events: none;
-    box-shadow: 0 0 ${size * 2}px ${color};
+    box-shadow: 0 0 ${size}px ${color};
     animation: glitterFloat ${duration}ms ease-out forwards;
     z-index: 9999;
+    will-change: transform, opacity;
   `;
 
   document.body.appendChild(glitter);
 
-  setTimeout(() => glitter.remove(), duration);
+  setTimeout(() => {
+    if (glitter.parentNode) {
+      glitter.remove();
+    }
+  }, duration);
 }
 
 // Add glitter animation to stylesheet dynamically
 const style = document.createElement("style");
 style.textContent = `
   @keyframes glitterFloat {
-    0% {
-      opacity: 1;
-      transform: translate(0, 0) scale(1);
-    }
-    100% {
-      opacity: 0;
-      transform: translate(${(Math.random() - 0.5) * 100}px, ${Math.random() * 100 + 50}px) scale(0);
-    }
+   0% {
+     opacity: 1;
+     transform: translate(0, 0) scale(1);
+   }
+   100% {
+     opacity: 0;
+     transform: translate(${(Math.random() - 0.5) * 80}px, ${Math.random() * 80 + 40}px) scale(0);
+   }
   }
 `;
 document.head.appendChild(style);
 
-// Interactive hover effects on buttons and links
+// Interactive hover effects on buttons and links - reduced for performance
 const interactiveElements = document.querySelectorAll("a, button, .button, .panel, .mini-card");
 
 interactiveElements.forEach((el) => {
   el.addEventListener("mouseenter", (e) => {
-    for (let i = 0; i < 15; i++) {
-      createGlitter(e.clientX, e.clientY);
-    }
+   for (let i = 0; i < 5; i++) {
+     createGlitter(e.clientX, e.clientY);
+   }
   });
 });
 

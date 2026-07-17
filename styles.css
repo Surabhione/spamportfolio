@@ -38,40 +38,9 @@ body {
     radial-gradient(circle at 88% 75%, var(--orange-light) 0%, transparent 8%),
     radial-gradient(circle at 12% 60%, var(--orange) 0%, transparent 6%),
     radial-gradient(circle at 82% 15%, var(--burgundy) 0%, transparent 7%),
-    radial-gradient(circle at 45% 85%, var(--orange) 0%, transparent 7%),
-    /* Extra flowers */
-    radial-gradient(circle at 8% 35%, var(--burgundy-light) 0%, transparent 5%),
-    radial-gradient(circle at 92% 42%, var(--orange-light) 0%, transparent 5%),
-    radial-gradient(circle at 30% 15%, var(--burgundy) 0%, transparent 6%),
-    radial-gradient(circle at 65% 78%, var(--burgundy-dark) 0%, transparent 5%),
-    radial-gradient(circle at 40% 60%, var(--orange) 0%, transparent 5%),
-    /* Small burgundy dots scattered */
-    radial-gradient(circle at 5% 8%, #a03850 0%, transparent 2%),
-    radial-gradient(circle at 18% 42%, #7d2839 0%, transparent 2.5%),
-    radial-gradient(circle at 28% 28%, #a03850 0%, transparent 2%),
-    radial-gradient(circle at 42% 12%, #7d2839 0%, transparent 2%),
-    radial-gradient(circle at 58% 38%, #a03850 0%, transparent 2.5%),
-    radial-gradient(circle at 73% 15%, #7d2839 0%, transparent 2%),
-    radial-gradient(circle at 85% 48%, #a03850 0%, transparent 2%),
-    radial-gradient(circle at 95% 25%, #7d2839 0%, transparent 2.5%),
-    radial-gradient(circle at 12% 78%, #a03850 0%, transparent 2%),
-    radial-gradient(circle at 35% 92%, #7d2839 0%, transparent 2%),
-    radial-gradient(circle at 52% 68%, #a03850 0%, transparent 2.5%),
-    radial-gradient(circle at 70% 88%, #7d2839 0%, transparent 2%),
-    radial-gradient(circle at 88% 62%, #a03850 0%, transparent 2%),
-    radial-gradient(circle at 10% 52%, #7d2839 0%, transparent 2%),
-    radial-gradient(circle at 48% 45%, #a03850 0%, transparent 2.5%),
-    radial-gradient(circle at 75% 72%, #7d2839 0%, transparent 2%),
-    /* Stripes */
-    repeating-linear-gradient(
-      90deg,
-      transparent,
-      transparent 80px,
-      rgba(107, 125, 42, 0.08) 80px,
-      rgba(107, 125, 42, 0.08) 160px
-    );
+    radial-gradient(circle at 45% 85%, var(--orange) 0%, transparent 7%);
   background-attachment: fixed;
-  animation: float-background 20s ease-in-out infinite;
+  background-size: 100% 100%;
   line-height: 1.6;
   position: relative;
 }
@@ -89,6 +58,7 @@ body::before {
   animation: drift-left 30s linear infinite;
   pointer-events: none;
   z-index: -1;
+  will-change: transform;
 }
 
 body::after {
@@ -104,6 +74,7 @@ body::after {
   animation: drift-right 35s linear infinite reverse;
   pointer-events: none;
   z-index: -1;
+  will-change: transform;
 }
 
 a {
